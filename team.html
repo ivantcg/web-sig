@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>KidKinder - Kindergarten Website Template</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Free HTML Templates" name="keywords">
+    <meta content="Free HTML Templates" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Kombinasi Font Premium: Montserrat + Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Flaticon Font -->
+    <link href="lib/flaticon/font/flaticon.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navbar Start -->
+    <div class="container-fluid bg-light position-relative shadow">
+        <nav class="navbar navbar-expand-lg bg-light navbar-light py-3 py-lg-0 px-0 px-lg-5">
+            <a href="" class="navbar-brand font-weight-bold text-secondary" style="font-size: 50px;">
+                <i class="fas fa-chart-line"></i>
+                <span class="text-primary">Data Pengangguran</span>
+            </a>
+            <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+                <div class="navbar-nav font-weight-bold mx-auto py-0">
+                    <a href="index.html" class="nav-item nav-link active">Home</a>
+                    <a href="about.html" class="nav-item nav-link">About</a>
+                    <a href="class.html" class="nav-item nav-link">Statistik</a>
+                    <a href="team.html" class="nav-item nav-link">Peta&Data</a>
+                    <a href="contact.html" class="nav-item nav-link">Contact</a>
+                </div>
+                <div class="d-flex align-items-center flex-column ml-3">
+                    <div class="rounded-circle overflow-hidden shadow-sm" style="width: 55px; height: 55px; border: 2px solid #007bff;">
+                        <img src="img/foto profil.jpeg" alt="User Profile" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+
+                    <!-- Nama Profil -->
+                    <span class="mt-1 font-weight-bold" style="font-size: 12px; color: #333;">
+                    Ivan Fatechah
+                </span>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <!-- Navbar End -->
+
+
+    <!-- Header Start -->
+    <div class="container-fluid bg-secondary mb-5">
+        <div class="d-flex flex-column align-items-center justify-content-center" style="min-height: 300px">
+            <h3 class="display-3 font-weight-bold text-white">Peta dan Data</h3>
+            <div class="d-inline-flex text-white">
+                <p class="m-0"><a class="text-white" href="">Home</a></p>
+                <p class="m-0 px-2">/</p>
+                <p class="m-0">Peta dan Data</p>
+            </div>
+        </div>
+    </div>
+    <!-- Header End -->
+
+
+    <!-- Team Start -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5">
+                    <iframe src="petaqgis/index.html" frameborder="0" style="width: 90%; height: 600px; border: 2px solid #ccc; border-radius: 10px;"></iframe>
+                </div>
+                <div class="mt-4 mb-4 p-3 bg-white shadow-sm rounded" style="max-width: 350px;">
+                    <h5 class="font-weight-bold mb-3">Legenda Peta</h5>
+
+                    <div class="d-flex align-items-center mb-2">
+                        <span style="width: 22px; height: 22px; background:#08306b; display:inline-block; margin-right:10px;"></span>
+                        <span>Pengangguran Tinggi</span>
+                    </div>
+
+                    <div class="d-flex align-items-center mb-2">
+                        <span style="width: 22px; height: 22px; background:#2171b5; display:inline-block; margin-right:10px;"></span>
+                        <span>Pengangguran Menengah</span>
+                    </div>
+
+                    <div class="d-flex align-items-center mb-2">
+                        <span style="width: 22px; height: 22px; background:#6baed6; display:inline-block; margin-right:10px;"></span>
+                        <span>Pengangguran Rendah</span>
+                    </div>
+
+                    <div class="d-flex align-items-center">
+                        <span style="width: 22px; height: 22px; background:#deebf7; display:inline-block; margin-right:10px;"></span>
+                        <span>Sangat Rendah</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+                    <p class="section-title pr-5"><span class="pr-2">Learn About Us</span></p>
+                    <h1 class="mb-4">Deskripsi Peta</h1>
+                    <p>Secara umum, peta ini menunjukkan adanya persebaran penduduk yang bervariasi di Kecamatan Pegandon, di mana konsentrasi tertinggi terdapat di wilayah tengah–utara seperti Tegorejo dan Pegandon, sementara desa selatan dan barat seperti
+                        Puguh dan Pekunden memiliki penduduk lebih rendah. Visualisasi ini dapat membantu dalam perencanaan pembangunan, pelayanan publik, dan analisis kepadatan penduduk di wilayah Kecamatan Pegandon.
+                    </p>
+                    <div class="row pt-2 pb-4">
+                        <div class="col-6 col-md-8">
+                            <ul class="list-inline m-0">
+                                <li class="py-2 border-top border-bottom"><i class="fa fa-check text-primary mr-3"></i>Desa dengan Kepadatan Penduduk Tinggi (warna biru tua)</li>
+                                <li class="py-2 border-bottom"><i class="fa fa-check text-primary mr-3"></i>Desa dengan Jumlah Penduduk Menengah (warna biru sedang)</li>
+                                <li class="py-2 border-bottom"><i class="fa fa-check text-primary mr-3"></i>Desa dengan Jumlah Penduduk Rendah (warna biru muda hingga putih)</li>
+                                <li class="py-2 border-bottom"><i class="fa fa-check text-primary mr-3"></i>Wilayah Terluas: Wonosekari / Wonosari (bagian selatan peta)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="row mt-5">
+
+                        <div class="col-md-4 mb-4">
+                            <div class="p-4 bg-white shadow-sm rounded border-left border-danger h-100">
+                                <h5 class="font-weight-bold">Desa Pengangguran Tertinggi</h5>
+                                <h3 class="text-danger mt-3 mb-2">Wonosari</h3>
+                                <p class="text-secondary mb-0">
+                                    Memiliki jumlah pengangguran tertinggi, dipengaruhi luas wilayah yang besar dan persebaran penduduk tidak merata.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 mb-4">
+                            <div class="p-4 bg-white shadow-sm rounded border-left border-warning h-100">
+                                <h5 class="font-weight-bold">Desa Pengangguran Menengah</h5>
+                                <h3 class="text-warning mt-3 mb-2">Tegorejo & Puguh</h3>
+                                <p class="text-secondary mb-0">
+                                    Desa dengan jumlah pengangguran kategori sedang, memerlukan program peningkatan keterampilan kerja dan UMKM.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 mb-4">
+                            <div class="p-4 bg-white shadow-sm rounded border-left border-success h-100">
+                                <h5 class="font-weight-bold">Desa Pengangguran Terendah</h5>
+                                <h3 class="text-success mt-3 mb-2">Pegandon & Penanggulan</h3>
+                                <p class="text-secondary mb-0">
+                                    Desa dengan angka pengangguran paling rendah, cenderung stabil, ditunjang akses ekonomi lebih baik.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <a href="" class="btn btn-primary mt-2 py-2 px-4">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Team End -->
+
+
+    <!-- Testimonial Start -->
+    <div class="container-fluid py-5">
+        <div class="container p-0">
+            <div class="text-center pb-2">
+                <p class="section-title px-5"><span class="px-2">Penjelasan</span></p>
+                <h1 class="mb-4"></h1>
+            </div>
+            <div class="owl-carousel testimonial-carousel">
+                <div class="testimonial-item px-3">
+                    <div class="bg-light shadow-sm rounded mb-4 p-4">
+                        <h3 class="fas fa-quote-left text-primary mr-3"></h3>
+                        Desa dengan Kepadatan Penduduk Tinggi (warna biru tua): Tegorejo Pegandon Gubugsari (bagian atas) Desa-desa ini tampak berwarna lebih gelap, menandakan bahwa jumlah penduduknya relatif lebih besar dibanding desa lain di Kecamatan Pegandon. </div>
+
+                </div>
+                <div class="testimonial-item px-3">
+                    <div class="bg-light shadow-sm rounded mb-4 p-4">
+                        <h3 class="fas fa-quote-left text-primary mr-3"></h3>
+                        Desa dengan Jumlah Penduduk Menengah (warna biru sedang): Karangmulyo Purwosari Margomulyo Gubugsari (bagian bawah) Desa-desa ini berada pada kategori penduduk menengah, tidak terlalu padat namun juga tidak rendah. </div>
+
+                </div>
+                <div class="testimonial-item px-3">
+                    <div class="bg-light shadow-sm rounded mb-4 p-4">
+                        <h3 class="fas fa-quote-left text-primary mr-3"></h3>
+                        Desa dengan Jumlah Penduduk Rendah (warna biru muda hingga putih): Pekunden Puguh Pesaren Pucangrejo Desa-desa ini tampak berwarna lebih terang, menunjukkan bahwa jumlah penduduknya relatif lebih sedikit. </div>
+
+                </div>
+                <div class="testimonial-item px-3">
+                    <div class="bg-light shadow-sm rounded mb-4 p-4">
+                        <h3 class="fas fa-quote-left text-primary mr-3"></h3>
+                        Wilayah Terluas: Wonosekari / Wonosari (bagian selatan peta) Desa ini tampak memiliki wilayah geografis paling luas, tetapi tidak berada pada warna paling gelap, sehingga luas wilayah tidak selalu berbanding lurus dengan jumlah penduduk. </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonial End -->
+
+    <!-- Faktor Penyebab -->
+    <div class="mt-4 p-4 bg-white rounded shadow-sm">
+        <h4 class="font-weight-bold mb-3 text-dark">Faktor Penyebab Pengangguran (Analisis Spasial)</h4>
+
+        <ul class="text-secondary mb-0">
+            <li class="mb-2">Ketersediaan lapangan kerja yang tidak merata antar desa.</li>
+            <li class="mb-2">Perbedaan tingkat pendidikan dan keterampilan angkatan kerja.</li>
+            <li class="mb-2">Jarak desa terhadap pusat ekonomi dan akses transportasi.</li>
+            <li class="mb-2">Kepadatan penduduk yang memengaruhi persaingan kerja.</li>
+            <li>Dampak migrasi keluar ↔ masuk angkatan kerja usia produktif.</li>
+        </ul>
+    </div>
+    <!-- Faktor Penyebab -->
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-secondary text-white mt-5 py-5 px-sm-3 px-md-5">
+        <div class="row pt-5">
+            <div class="col-lg-3 col-md-6 mb-5">
+                <a href="" class="navbar-brand font-weight-bold text-primary m-0 mb-4 p-0" style="font-size: 40px; line-height: 40px;">
+                    <i class="fas fa-chart-line"></i>
+                    <span class="text-primary">Note</span>
+                </a>
+                <p>Labore dolor amet ipsum ea, erat sit ipsum duo eos. Volup amet ea dolor et magna dolor, elitr rebum duo est sed diam elitr. Stet elitr stet diam duo eos rebum ipsum diam ipsum elitr.</p>
+                <div class="d-flex justify-content-start mt-4">
+                    <a class="btn btn-outline-primary rounded-circle text-center mr-2 px-0" style="width: 38px; height: 38px;" href="#"><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-outline-primary rounded-circle text-center mr-2 px-0" style="width: 38px; height: 38px;" href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-outline-primary rounded-circle text-center mr-2 px-0" style="width: 38px; height: 38px;" href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a class="btn btn-outline-primary rounded-circle text-center mr-2 px-0" style="width: 38px; height: 38px;" href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-5">
+                <h3 class="text-primary mb-4">Kontak Kami</h3>
+                <div class="d-flex">
+                    <h4 class="fa fa-map-marker-alt text-primary"></h4>
+                    <div class="pl-3">
+                        <h5 class="text-white">Alamat</h5>
+                        <p>Kendal</p>
+                    </div>
+                </div>
+                <div class="d-flex">
+                    <h4 class="fa fa-envelope text-primary"></h4>
+                    <div class="pl-3">
+                        <h5 class="text-white">Email</h5>
+                        <p>ifanfatechah@gmail.com</p>
+                    </div>
+                </div>
+                <div class="d-flex">
+                    <h4 class="fa fa-phone-alt text-primary"></h4>
+                    <div class="pl-3">
+                        <h5 class="text-white">Phone</h5>
+                        <p>+012 345 67890</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-5">
+                <h3 class="text-primary mb-4">Quick Links</h3>
+                <div class="d-flex flex-column justify-content-start">
+                    <a class="text-white mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Home</a>
+                    <a class="text-white mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>About Us</a>
+                    <a class="text-white mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Our Classes</a>
+                    <a class="text-white mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Our Teachers</a>
+                    <a class="text-white mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Our Blog</a>
+                    <a class="text-white" href="#"><i class="fa fa-angle-right mr-2"></i>Contact Us</a>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-5">
+                <h3 class="text-primary mb-4">Newsletter</h3>
+                <form action="">
+                    <div class="form-group">
+                        <input type="text" class="form-control border-0 py-4" placeholder="Your Name" required="required" />
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-control border-0 py-4" placeholder="Your Email" required="required" />
+                    </div>
+                    <div>
+                        <button class="btn btn-primary btn-block border-0 py-3" type="submit">Submit Now</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="container-fluid pt-5" style="border-top: 1px solid rgba(23, 162, 184, .2);;">
+            <p class="m-0 text-center text-white">
+                &copy; <a class="text-primary font-weight-bold" href="#">Your Site Name</a>. All Rights Reserved.
+
+                <!--/*** The author’s attribution link must remain intact in the template. ***/-->
+                <!--/*** If you wish to remove this credit link, please purchase the Pro Version . ***/-->
+                Designed by <a class="text-primary font-weight-bold" href="https://htmlcodex.com">HTML Codex</a>
+            </p>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-primary p-3 back-to-top"><i class="fa fa-angle-double-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
